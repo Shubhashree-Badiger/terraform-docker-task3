@@ -1,0 +1,4 @@
+terraform init
+
+Initializing provider plugins...
+Terraform has been successfully initialized!

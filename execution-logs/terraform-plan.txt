@@ -1,0 +1,3 @@
+terraform plan
+
+Plan: 2 to add, 0 to change, 0 to destroy.

@@ -1,0 +1,6 @@
+terraform destroy
+
+docker_container.nginx_container: Destroyed
+docker_image.nginx_image: Destroyed
+
+Destroy complete! Resources: 2 destroyed.
